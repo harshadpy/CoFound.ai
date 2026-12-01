@@ -53,6 +53,12 @@
 
 <br/>
 
+
+## 🔗 Project Links
+
+- 🚀 **Live Demo:** [Try CoFound.ai](https://cofound-ai-p8ng.onrender.com/)
+- 💼 **Project Showcase:** [View on LinkedIn](https://lnkd.in/p/dF29yShX)
+
 ## 📖 Overview
 
 **CoFound.ai** is an agentic venture evaluation platform that acts as your AI Co-Founder. Drop in a raw, napkin-sketch startup concept and **11 specialized agentic workers** orchestrate in parallel — scraping the live web, quantifying total addressable markets (TAM), mapping competitor moats, validating customer willingness-to-pay, and running adversarial red-team critique.
