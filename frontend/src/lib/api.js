@@ -3,19 +3,13 @@
  * 
  * Automatically resolves the backend API origin:
  * 1. Explicit import.meta.env.VITE_API_URL (if provided during build or runtime)
- * 2. If running on *.onrender.com, defaults to the live Render backend: https://cofound-ai.onrender.com
- * 3. Localhost / 127.0.0.1: defaults to empty string (proxied via Vite dev server)
+ * 2. Otherwise defaults to empty string (same-origin requests for unified Render/Docker deploys,
+ *    or proxied via Vite dev server / Netlify / Vercel rewrites)
  */
 
 export function getApiBaseUrl() {
     if (import.meta.env.VITE_API_URL) {
         return import.meta.env.VITE_API_URL.replace(/\/+$/, '');
-    }
-    if (typeof window !== 'undefined') {
-        const hostname = window.location.hostname;
-        if (hostname.includes('.onrender.com')) {
-            return 'https://cofound-ai.onrender.com';
-        }
     }
     return '';
 }

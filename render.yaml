@@ -37,7 +37,7 @@ services:
     routes:
       - type: rewrite
         source: /api/*
-        destination: https://cofound-ai.onrender.com/api/*
+        destination: https://cofound-ai-p8ng.onrender.com/api/*
       - type: rewrite
         source: /*
         destination: /index.html
